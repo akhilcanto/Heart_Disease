@@ -1,8 +1,9 @@
+fastapi
+uvicorn
+pydantic
 requests
 streamlit
-Path
 pandas
-FastAPI 
-HTTPException
-BaseModel
-Field
+numpy
+scikit-learn==X.Y.Z
+joblib

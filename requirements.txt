@@ -5,5 +5,4 @@ requests
 streamlit
 pandas
 numpy
-scikit-learn==X.Y.Z
 joblib

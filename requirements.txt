@@ -1,0 +1,8 @@
+requests
+streamlit
+Path
+pandas
+FastAPI 
+HTTPException
+BaseModel
+Field
